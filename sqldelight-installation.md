@@ -3,8 +3,8 @@
 ```groovy
 // build.gradle.kts (root)
 buildscript {
-	...
-	dependencies {
+   ...
+      dependencies {
 		...
 		classpath("com.squareup.sqldelight:gradle-plugin:1.5.3")
 	}
