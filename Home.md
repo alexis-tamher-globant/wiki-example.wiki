@@ -1,6 +1,6 @@
 # Kotlin Multiplatform Mobile
 
-### SqlDelight
+### [SqlDelight](https://github.com/alexis-tamher-globant/wiki-example/wiki/DaggerHilt)
 ### DaggerHilt
 ### Koin
 ### Ktor
